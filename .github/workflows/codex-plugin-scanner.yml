@@ -19,6 +19,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Codex plugin scanner
-        uses: hashgraph-online/hol-codex-plugin-scanner-action@d69cef037c79f1d88bf6cacaf544a6a51c95ca64 # v1
+        uses: hashgraph-online/hol-codex-plugin-scanner-action@8b32d766d10b1abce3bb02d1ce97dc856b565737 # v1.2.821
         with:
           plugin_dir: "."
